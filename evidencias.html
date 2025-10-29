@@ -1,0 +1,89 @@
+<!-- ==========================
+  evidencias.html — Galería con categorías (zoom imágenes / PDFs nueva pestaña)
+============================= -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evidencias | Portafolio TIC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="page evidencias bg-grid">
+  <a class="home-avatar" href="index.html" title="Volver a Portada">
+    <img src="assets/tu-foto-mini.jpg" alt="Foto de Alexander Jaquez" />
+  </a>
+
+  <main class="container reveal">
+    <h2 class="techno">Galería de evidencias</h2>
+    <p class="lead">Cada sección es un carrusel automático (pausa al pasar el ratón). Clic para zoom (imágenes) o abrir en nueva pestaña (PDF).</p>
+
+    <h3 class="cat-title techno">Formación Docente</h3>
+    <section class="carousel" data-autoplay="true" data-interval="4000">
+      <div class="track">
+        <figure class="slide evidence" data-type="img"><img src="evidencias/formacion-1.jpg" alt="Formación 1"><figcaption>Taller Classroom (A)</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/formacion-2.jpg" alt="Formación 2"><figcaption>Taller Formularios (B)</figcaption></figure>
+        <figure class="slide evidence" data-type="pdf" data-link="https://drive.google.com/REEMPLAZA_FORMACION_PDF1"><img src="evidencias/thumb-formacion-1.png" alt="Programa"><figcaption>Programa de capacitación</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/formacion-3.jpg" alt="Formación 3"><figcaption>Comunidades de práctica</figcaption></figure>
+      </div>
+      <button class="nav prev" aria-label="Anterior">◂</button>
+      <button class="nav next" aria-label="Siguiente">▸</button>
+    </section>
+
+    <h3 class="cat-title techno">Proyectos Pedagógicos</h3>
+    <section class="carousel" data-autoplay="true" data-interval="4000">
+      <div class="track">
+        <figure class="slide evidence" data-type="img"><img src="evidencias/proyecto-1.jpg" alt="Proyecto 1"><figcaption>Blog de Aula</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/proyecto-2.jpg" alt="Proyecto 2"><figcaption>Robótica educativa</figcaption></figure>
+        <figure class="slide evidence" data-type="pdf" data-link="https://drive.google.com/REEMPLAZA_PROYECTO_PDF1"><img src="evidencias/thumb-proyecto-1.png" alt="Informe"><figcaption>Informe de proyecto</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/proyecto-3.jpg" alt="Proyecto 3"><figcaption>Feria TIC</figcaption></figure>
+      </div>
+      <button class="nav prev" aria-label="Anterior">◂</button>
+      <button class="nav next" aria-label="Siguiente">▸</button>
+    </section>
+
+    <h3 class="cat-title techno">Soporte Técnico</h3>
+    <section class="carousel" data-autoplay="true" data-interval="4000">
+      <div class="track">
+        <figure class="slide evidence" data-type="img"><img src="evidencias/soporte-1.jpg" alt="Soporte 1"><figcaption>Proyectores</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/soporte-2.jpg" alt="Soporte 2"><figcaption>Laboratorio TIC</figcaption></figure>
+        <figure class="slide evidence" data-type="pdf" data-link="https://drive.google.com/REEMPLAZA_SOPORTE_PDF1"><img src="evidencias/thumb-soporte-1.png" alt="Reporte"><figcaption>Reporte de incidencias</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/soporte-3.jpg" alt="Soporte 3"><figcaption>Inventario</figcaption></figure>
+      </div>
+      <button class="nav prev" aria-label="Anterior">◂</button>
+      <button class="nav next" aria-label="Siguiente">▸</button>
+    </section>
+
+    <h3 class="cat-title techno">Recursos Didácticos</h3>
+    <section class="carousel" data-autoplay="true" data-interval="4000">
+      <div class="track">
+        <figure class="slide evidence" data-type="img"><img src="evidencias/recurso-1.jpg" alt="Recurso 1"><figcaption>Guía Visual 1</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/recurso-2.jpg" alt="Recurso 2"><figcaption>Infografía 1</figcaption></figure>
+        <figure class="slide evidence" data-type="pdf" data-link="https://drive.google.com/REEMPLAZA_RECURSOS_PDF1"><img src="evidencias/thumb-recurso-1.png" alt="Ficha"><figcaption>Ficha de trabajo</figcaption></figure>
+        <figure class="slide evidence" data-type="img"><img src="evidencias/recurso-3.jpg" alt="Recurso 3"><figcaption>Plantilla PPT</figcaption></figure>
+      </div>
+      <button class="nav prev" aria-label="Anterior">◂</button>
+      <button class="nav next" aria-label="Siguiente">▸</button>
+    </section>
+
+    <div class="section-cta">
+      <a class="btn" href="instrumentos.html">Volver a Instrumentos</a>
+    </div>
+  </main>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="close" aria-label="Cerrar">×</button>
+    <img id="lightboxImg" alt="Imagen ampliada" />
+    <p id="lightboxCap" class="caption"></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-nav">
+      <a class="btn nav prev" href="cronograma.html">◂ Anterior</a>
+      <a class="btn nav next" href="index.html">Ir a Portada ▸</a>
+    </div>
+    <small>© <span id="anio">2025–2026</span> · Alexander Jaquez</small>
+  </footer>
+
+  <script src="assets/app.js"></script>

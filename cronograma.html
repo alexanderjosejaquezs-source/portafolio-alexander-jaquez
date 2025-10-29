@@ -1,0 +1,110 @@
+<!-- ==========================
+  cronograma.html — Cronograma mensual + Gantt dinámico (A/B/C)
+============================= -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cronograma | Portafolio TIC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="page cronograma bg-grid">
+  <a class="home-avatar" href="index.html" title="Volver a Portada">
+    <img src="assets/tu-foto-mini.jpg" alt="Foto de Alexander Jaquez" />
+  </a>
+
+  <main class="container reveal">
+    <header class="page-header">
+      <h2 class="techno">Cronograma de actividades TIC</h2>
+      <p class="lead">Dinamizadores: <strong>A: Alexander Jaquez</strong> · <strong>B: Juan Carlos Rodríguez</strong> · <strong>C: Ronald Dotel</strong></p>
+      <p class="lead">Código de colores: <span class="pill planned">Planificadas</span> <span class="pill progress">En proceso</span> <span class="pill done">Completas</span></p>
+      <div class="cronograma-actions">
+        <a class="btn" target="_blank" href="assets/dias-de-clases.pdf">Ver Calendario Escolar (PDF)</a>
+      </div>
+    </header>
+
+    <section class="filters">
+      <label>Filtrar por dinamizador:</label>
+      <div class="filter-group">
+        <label><input type="checkbox" class="filter-dz" value="A" checked> Alexander (A)</label>
+        <label><input type="checkbox" class="filter-dz" value="B" checked> Juan Carlos (B)</label>
+        <label><input type="checkbox" class="filter-dz" value="C" checked> Ronald (C)</label>
+      </div>
+      <label>Estado:</label>
+      <div class="filter-group">
+        <label class="pill planned"><input type="checkbox" class="filter-state" value="planned" checked> Planificada</label>
+        <label class="pill progress"><input type="checkbox" class="filter-state" value="progress" checked> En proceso</label>
+        <label class="pill done"><input type="checkbox" class="filter-state" value="done" checked> Completa</label>
+      </div>
+    </section>
+
+    <section id="lista-mensual" class="lista-mensual">
+      <!-- Fallback si no existe assets/cronograma.json -->
+      <ul id="timeline" class="timeline">
+        <li class="event planned" data-dz="A" data-start="2025-09-10" data-end="2025-09-10">
+          <div class="event-badge">A</div>
+          <div class="event-body">
+            <h3>Capacitación: Uso de Google Classroom</h3>
+            <p><strong>Fecha:</strong> 2025-09-10 · <strong>Lugar:</strong> Sala de informática</p>
+            <p class="desc">Sesión inicial para docentes de primer ciclo.</p>
+          </div>
+        </li>
+        <li class="event progress" data-dz="B" data-start="2025-10-02" data-end="2025-10-04">
+          <div class="event-badge">B</div>
+          <div class="event-body">
+            <h3>Soporte técnico: mantenimiento proyectores</h3>
+            <p><strong>Fecha:</strong> 2025-10-02 al 2025-10-04 · <strong>Lugar:</strong> Aulas 1–5</p>
+            <p class="desc">Cambio de lámparas y limpieza de filtros.</p>
+          </div>
+        </li>
+        <li class="event done" data-dz="C" data-start="2025-10-15" data-end="2025-10-15">
+          <div class="event-badge">C</div>
+          <div class="event-body">
+            <h3>Taller: Evaluación con Formularios Google</h3>
+            <p><strong>Fecha:</strong> 2025-10-15 · <strong>Lugar:</strong> Biblioteca</p>
+            <p class="desc">Creación de rúbricas y cuestionarios.</p>
+          </div>
+        </li>
+        <li class="event planned" data-dz="A" data-start="2025-11-05" data-end="2025-11-12">
+          <div class="event-badge">A</div>
+          <div class="event-body">
+            <h3>Proyecto: Blog de Aula de Ciencias</h3>
+            <p><strong>Fecha:</strong> 2025-11-05 al 2025-11-12 · <strong>Lugar:</strong> Laboratorio</p>
+            <p class="desc">Acompañamiento a 2.º B y 3.º A.</p>
+          </div>
+        </li>
+        <li class="event progress" data-dz="C" data-start="2025-11-22" data-end="2025-11-30">
+          <div class="event-badge">C</div>
+          <div class="event-body">
+            <h3>Inventario de equipos TIC</h3>
+            <p><strong>Fecha:</strong> 2025-11-22 al 2025-11-30 · <strong>Lugar:</strong> Dirección</p>
+            <p class="desc">Actualización de hoja maestra y etiquetas.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="gantt-wrap">
+      <h3 class="techno">Gráfico de Gantt</h3>
+      <div id="gantt" class="gantt" role="img" aria-label="Gráfico de Gantt de actividades"></div>
+      <p class="muted tiny">Edita fechas en los eventos del HTML (data-start/data-end) o crea <code>assets/cronograma.json</code> para actualizar la vista mensual y el Gantt automáticamente.</p>
+    </section>
+
+    <div class="section-cta">
+      <a class="btn" href="evidencias.html">Ir a Evidencias</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-nav">
+      <a class="btn nav prev" href="instrumentos.html">◂ Anterior</a>
+      <a class="btn nav next" href="evidencias.html">Siguiente ▸</a>
+    </div>
+    <small>© <span id="anio">2025–2026</span> · Alexander Jaquez</small>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

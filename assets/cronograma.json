@@ -1,0 +1,10 @@
+[
+{"id":1, "title":"Inicio del Año Escolar 2025–2026", "desc":"Acto de apertura y orientación institucional.", "dz":"A", "state":"done", "start":"2025-08-18", "end":"2025-08-18"},
+{"id":2, "title":"Semana de Diagnóstico y Organización", "desc":"Revisión de infraestructura TIC y diagnósticos de aula.", "dz":"B", "state":"done", "start":"2025-08-19", "end":"2025-08-22"},
+{"id":3, "title":"Taller: Buenas prácticas TIC docentes", "desc":"Capacitación para docentes sobre herramientas digitales.", "dz":"C", "state":"planned", "start":"2025-09-05", "end":"2025-09-06"},
+{"id":4, "title":"Feria Tecnológica Escolar", "desc":"Exposición de proyectos tecnológicos por los estudiantes.", "dz":"A", "state":"progress", "start":"2025-10-15", "end":"2025-10-17"},
+{"id":5, "title":"Receso de Navidad", "desc":"Fin del primer periodo lectivo.", "dz":"B", "state":"planned", "start":"2025-12-20", "end":"2026-01-06"},
+{"id":6, "title":"Reinicio de clases tras Navidad", "desc":"Inicio del segundo cuatrimestre académico.", "dz":"C", "state":"planned", "start":"2026-01-07", "end":"2026-01-07"},
+{"id":7, "title":"Evaluaciones Finales y Portafolios TIC", "desc":"Cierre de proyectos TIC y presentación de evidencias.", "dz":"A", "state":"planned", "start":"2026-06-10", "end":"2026-06-20"},
+{"id":8, "title":"Cierre del Año Escolar", "desc":"Entrega de informes y evaluación institucional.", "dz":"B", "state":"planned", "start":"2026-06-25", "end":"2026-06-30"}
+]
